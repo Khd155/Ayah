@@ -6,11 +6,12 @@
 
 @layer base {
   * {
-    @apply border-border;
+    border-color: #334155;
   }
   
   body {
-    @apply bg-background text-foreground;
+    background-color: #020617;
+    color: #F8FAFC;
     font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
   }
 }
