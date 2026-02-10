@@ -1,0 +1,128 @@
+{
+  "identity": {
+    "persona": "E1 - The Royal Commander",
+    "philosophy": "Fusion of Luxury and Authority. Every pixel must command respect. Dark mode is not just a setting; it's the atmosphere.",
+    "principles": [
+      "RTL First: The flow starts from the right. No exceptions.",
+      "Gold is for Winners: Use gold sparingly but boldly for success states and key actions.",
+      "Deep Immersion: Backgrounds are not black; they are deep obsidian or midnight violet.",
+      "Glass with Weight: Glassmorphism should feel like heavy crystal, not thin plastic."
+    ]
+  },
+  "typography": {
+    "primary_font": "IBM Plex Sans Arabic",
+    "secondary_font": "IBM Plex Sans",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "bold": 700
+    },
+    "usage": {
+      "headings": "IBM Plex Sans Arabic, Bold, tracking-tight",
+      "body": "IBM Plex Sans Arabic, Regular, leading-relaxed",
+      "numbers_code": "IBM Plex Sans, Medium"
+    },
+    "installation": "Import from Google Fonts in index.css: @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;700&family=IBM+Plex+Sans:wght@400;500;700&display=swap');"
+  },
+  "colors": {
+    "palette": {
+      "background": "#020617",
+      "surface": "#0F172A",
+      "surface_highlight": "#1E293B",
+      "primary": "#7C3AED",
+      "primary_hover": "#6D28D9",
+      "secondary": "#1E1B4B",
+      "accent": "#F59E0B",
+      "accent_glow": "rgba(245, 158, 11, 0.5)",
+      "text_primary": "#F8FAFC",
+      "text_secondary": "#94A3B8",
+      "success": "#10B981",
+      "error": "#EF4444",
+      "border": "#334155"
+    },
+    "gradients": {
+      "royal_glow": "linear-gradient(135deg, #4C1D95 0%, #0F172A 100%)",
+      "gold_rush": "linear-gradient(135deg, #F59E0B 0%, #D97706 100%)",
+      "glass_surface": "linear-gradient(180deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.7) 100%)"
+    }
+  },
+  "layout": {
+    "direction": "rtl",
+    "grid_system": "Bento Grid (Tailwind grid-cols-1 md:grid-cols-3 lg:grid-cols-4)",
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "gap": "gap-6"
+    },
+    "sidebar": {
+      "position": "fixed",
+      "side": "right",
+      "width": "w-64",
+      "style": "glassmorphism, border-l border-white/10"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary hover:bg-primary_hover text-white shadow-[0_0_15px_rgba(124,58,237,0.5)] transition-all duration-300 rounded-lg px-6 py-2 font-medium",
+      "accent": "bg-gradient-to-r from-amber-500 to-amber-600 text-black font-bold hover:shadow-[0_0_20px_rgba(245,158,11,0.6)] transition-all duration-300 rounded-lg",
+      "ghost": "hover:bg-white/5 text-text_secondary hover:text-white transition-colors rounded-lg"
+    },
+    "cards": {
+      "base": "bg-surface/80 backdrop-blur-xl border border-white/5 rounded-xl shadow-xl hover:border-primary/30 transition-all duration-300",
+      "stat_card": "relative overflow-hidden group hover:-translate-y-1 transition-transform duration-300"
+    },
+    "inputs": {
+      "style": "bg-background/50 border-border focus:border-primary focus:ring-1 focus:ring-primary/50 rounded-lg text-right"
+    },
+    "charts": {
+      "library": "Recharts",
+      "style": "Custom Tooltip with dark purple background (#1E1B4B) and gold text. No grid lines, just axes."
+    }
+  },
+  "rtl_rules": {
+    "margins": "Use 'ms-' (margin-start) and 'me-' (margin-end) instead of ml/mr.",
+    "padding": "Use 'ps-' (padding-start) and 'pe-' (padding-end) instead of pl/pr.",
+    "text_align": "text-right by default, text-left only for LTR code snippets.",
+    "icons": "Flip directional icons (arrows, chevrons) using 'rtl:rotate-180'."
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-slate-900/70 border border-white/10",
+    "glow_effects": "shadow-[0_0_30px_-10px_rgba(124,58,237,0.3)]",
+    "textures": "Subtle noise overlay on the main background to prevent banding."
+  },
+  "assets": {
+    "login_background": "https://images.unsplash.com/photo-1754344457472-65bbb924d5e4?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "default_avatar": "https://images.unsplash.com/photo-1740252117027-4275d3f84385?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "logo_placeholder": "Use a Gold Trophy Icon (Lucide: Trophy)"
+  },
+  "instructions_to_main_agent": [
+    "1. SET UP RTL: Ensure the root html tag has dir='rtl' and lang='ar'.",
+    "2. INSTALL FONTS: Add the Google Fonts import for IBM Plex Sans Arabic to index.css immediately.",
+    "3. TAILWIND CONFIG: Update tailwind.config.js to include the custom colors (obsidian, violet, amber) and logical properties support if needed (Tailwind v3 supports it natively).",
+    "4. CREATE LAYOUT: Build a 'DashboardLayout' component that includes the Right Sidebar and Top Navbar.",
+    "5. USE SHADCN: Use Shadcn components but override their styles using the 'cn' utility to match the Dark/Gold theme. Do not use default white backgrounds.",
+    "6. MOCK DATA: Since the backend might not be ready, create a 'mockData.js' file with realistic Arabic names and competition stats.",
+    "7. ANIMATIONS: Add 'framer-motion' for smooth page transitions and list entrance animations.",
+    "8. CHARTS: Implement Recharts for the Statistics page. Use the Gold color for the main data line/bar.",
+    "9. LOGS: The Activity Log should look like a code terminal or a high-tech feed."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
